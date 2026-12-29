@@ -1,12 +1,19 @@
 ---
 title: Civo API maintenance in NYC1
 date: 2026-12-29 03:14:00
-resolved: false
+resolved: true
+resolvedWhen: 2026-12-29 04:08:00
 # Possible severity levels: down, disrupted, notice
 severity: disrupted
 affected:
   - Civo API
 section: issue
+
+---
+
+2026-12-29 04:08 UTC
+
+The maintenance affecting the Civo API in the New York (NYC1) region is now complete, and API requests for NYC1 resources are working normally. This incident is now resolved. Thank you for your patience.
 
 ---
 
